@@ -43,3 +43,15 @@ MIT License — remix freely, deploy boldly, and spread good vibes. See the LICE
 
 ✨ Affirmation of the Day
 “You’re doing great. Let’s find some answers together 💡”
+
+---
+
+## 🔗 Live Demo
+
+Try Lazychatbot in your browser — no setup required:
+
+👉 [lazychatbot-8epwk7myq9higgrvinv6us.streamlit.app](https://lazychatbot-8epwk7myq9higgrvinv6us.streamlit.app)
+
+💬 Diagnosing symptoms with love, not latency  
+🧠 Powered by Python, Streamlit, and SoulFuel affirmations  
+🔓 MIT Licensed • Remixable • Built by Amit Chougule
